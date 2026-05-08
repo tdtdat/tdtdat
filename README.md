@@ -1,7 +1,9 @@
 <h1 align="center">Hey 👋 What's Up? I'm Đạt</h1>
 <h3 align="center">Lập trình là thú vui nhất cuộc sống, đặc biệt nếu nó xuất phát từ chính đam mê của bạn!</h3>
-
----
+<div align="center">
+  
+  ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=300&section=header&text=Dat%20Dev%&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=fff&desc=Lập+trình+viên&descAlignY=55&descSize=18)
+</div>
 
 <h3><img src="https://www.image2url.com/r2/default/gifs/1778229786098-9be6b6af-ec8d-47a0-b790-02245dd730b4.gif" width="35" /> Công nghệ sử dụng</h3>
 
