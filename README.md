@@ -38,9 +38,19 @@
 ### 📈 My GitHub Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=thjnh-t&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" />
+
+  <img 
+    src="https://streak-stats.demolab.com?user=thjnh-t&locale=en&mode=daily&theme=transparent&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=FFFFFF&dates=AAAAAA&sideNums=FFFFFF&currStreakNum=FFFFFF&border_radius=10" 
+    height="150" 
+  />
+
   <br/>
-  <img src="https://github-profile-trophy.vercel.app?username=thjnh-t&theme=dracula&row=1&column=5&no-frame=false&margin-w=8&margin-h=8" height="150" />
+
+  <img 
+    src="https://github-profile-trophy.vercel.app/?username=thjnh-t&theme=onestar&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=1&column=5" 
+    height="150" 
+  />
+
 </div>
 
 ---
