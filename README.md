@@ -50,7 +50,7 @@
     src="https://github-profile-trophy.vercel.app/?username=thjnh-t&theme=onestar&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=1&column=5" 
     height="150" 
   />
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Datdev&theme=react-dark&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF" alt="Contribution Graph" />
 </div>
 
 ---
